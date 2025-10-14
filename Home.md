@@ -1,1 +1,5 @@
-Welcome to the ISWREQUERIMIENTOS202502-1WilliamChavez-Grupo2b wiki!
+Autor: William Chavez Bravo
+email: william.chavezbrav@campusucc.edu.co
+Cargo: Estudiante Ingenieria de Software
+Semestre: 2
+
