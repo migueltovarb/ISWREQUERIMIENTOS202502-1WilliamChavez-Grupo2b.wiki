@@ -1,6 +1,6 @@
 
 
-# Ingenieria de Software 
+# Ingenieria de Software - Proyecto de Requerimientos
 
 # Autor: William Chavez Bravo
 
