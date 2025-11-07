@@ -15,3 +15,7 @@
 
 ### Semestre: 2
 
+## Proposito del proyecto: El proyecto se llamà ComidaYA! un sistema de gestiòn de pedidos en linea en el cual el cliente puede registrar su orden mediante la aplicaciòn, se desea estudiar los requerimientos del proyecto de gestiòn de pedidos en linea de un restaurante y ademàs su funcionalidad del proyecto dentro de la ingenieria de requisitos, para que no solamente cumpla las expectativas de los cliente sino tambièn del crecimiento econòmico demografico triunfe y consiga mas fortuna de forma virtual 
+
+<img width="152" height="148" alt="image" src="https://github.com/user-attachments/assets/b492a675-f482-49c1-ace7-e239ffaceec3" />
+
